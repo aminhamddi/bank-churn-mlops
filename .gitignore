@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+.pytest_cache/
+htmlcov/
+.coverage
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# MLflow
+mlruns/
+
+# Logs and outputs
+*.log
+confusion_matrix.png
+feature_importance.png
+drift_reports/
+
+# Secrets - NEVER COMMIT
+.env
+*.secret
+*.key
+*.pem
+credentials*.json
+azure-credentials.json
+
+# Data (usually too large)
+data/*.csv
+!data/.gitkeep
+
+# Build artifacts
+dist/
+build/
+*.egg
